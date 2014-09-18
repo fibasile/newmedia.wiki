@@ -24,7 +24,7 @@ An overview of the technologies available to create connected objects, and some 
 
 ### Slides:
 
-- **19/09/2014**: Course Introduction [slides](), New Media and Interaction [slides]()
+- **19/09/2014**: Course Introduction [slides](https://github.com/fibasile/newmedia/raw/master/Lesson00.pdf), New Media and Interaction [slides](https://github.com/fibasile/newmedia/raw/master/Lesson01.pdf)
 
 ### Assignments
 
