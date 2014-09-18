@@ -1,5 +1,14 @@
 Welcome to the New Media Course wiki!
 
-### Lectures:
+### Slides:
 
-Friday 19/09/2014
+- 19/09/2014: Course Introduction
+
+### Assignments
+
+TBD
+
+### Useful references
+
+TBD
+
