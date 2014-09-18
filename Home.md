@@ -10,8 +10,11 @@ Welcome to the New Media Course wiki!
 - 3 examples of good interaction design
 - 3 examples of bad interaction design
 - Define your final project
+
   a) sketch interactions
+
   b) define modalitites
+
   c) concept presentation - 3 min.
 
 ### Useful references
