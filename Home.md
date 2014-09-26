@@ -24,11 +24,11 @@ An overview of the technologies available to create connected objects, and some 
 
 ### Slides:
 
-- **19/09/2014**: Course Introduction [slides](https://github.com/fibasile/newmedia/raw/master/Lesson00.pdf), New Media and Interaction [slides](https://github.com/fibasile/newmedia/raw/master/Lesson01.pdf)
+- **26/09/2014**: Course Introduction [slides](https://github.com/fibasile/newmedia/raw/master/Lesson00.pdf), New Media and Interaction [slides](https://github.com/fibasile/newmedia/raw/master/Lesson01.pdf)
 
 ### Assignments
 
-**19/09/2014** 
+**26/09/2014** 
 - 3 examples of good interaction design
 - 3 examples of bad interaction design
 - Define your final project
@@ -41,6 +41,7 @@ An overview of the technologies available to create connected objects, and some 
 
 ### Useful references
 
-- Interaction Design http://interaction-design.org
+- Interaction Design Encyclopedia http://interaction-design.org
 - Processing http://processing.org
 - Arduino Playground http://playground.arduino.cc
+- Udacity - Intro to the Design of Everyday Things https://www.udacity.com/course/design101
