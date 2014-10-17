@@ -1,5 +1,11 @@
 Welcome to the New Media Course wiki!
 
+### Contacts
+
+Fiore Basile <fiore.basile@gmail.com>
+
++393284576081
+
 ### Syllabus
 
 **1° lesson New Media and Interaction**
