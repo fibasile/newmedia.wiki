@@ -26,7 +26,19 @@ An overview of the technologies available to create connected objects, and some 
 
 - **26/09/2014**: Course Introduction [slides](https://github.com/fibasile/newmedia/raw/master/Lesson00.pdf), New Media and Interaction [slides](https://github.com/fibasile/newmedia/raw/master/Lesson01.pdf)
 
+- **17/10/2014**: Programming interactivity [slides](https://github.com/fibasile/newmedia/raw/master/Lesson02.pdf)
+
 ### Assignments
+
+**17/10/2014**
+Based on the breakout game developed in class try:
+- Make the game go slower
+- Add 3 lives to be used before game over 
+- Add a score every time the paddle hits the ball
+- Add colored bricks to the top, that disappear when hit by the ball 
+- Use the processing IDE and add sound effects
+- Extra credits: make another game
+
 
 **26/09/2014** 
 - 3 examples of good interaction design
@@ -41,7 +53,10 @@ An overview of the technologies available to create connected objects, and some 
 
 ### Useful references
 
-- Interaction Design Encyclopedia http://interaction-design.org
-- Processing http://processing.org
-- Arduino Playground http://playground.arduino.cc
-- Udacity - Intro to the Design of Everyday Things https://www.udacity.com/course/design101
+- [Interaction Design Encyclopedia](http://interaction-design.org)
+- [Processing](http://processing.org)
+- [Processing.js](http://processingjs.org)
+- [OpenProcessing](http://openprocessing.org)
+- [Khan University Computer Programming Course](https://www.khanacademy.org/computing/cs/programming)
+- [Arduino Playground](http://playground.arduino.cc)
+- [Udacity - Intro to the Design of Everyday Things](https://www.udacity.com/course/design101)
