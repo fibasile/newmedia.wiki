@@ -34,6 +34,9 @@ An overview of the technologies available to create connected objects, and some 
 
 - **17/10/2014**: Programming interactivity [slides](https://github.com/fibasile/newmedia/raw/master/Lesson02.pdf), [examples](https://github.com/fibasile/newmedia/raw/master/pjs.zip)
 
+- **24/10/2014**: Interacting with the physical world [slides](https://github.com/fibasile/newmedia/raw/master/Lesson03.pdf)
+
+
 ### Assignments
 
 **17/10/2014**
@@ -56,6 +59,13 @@ Based on the breakout game developed in class try:
   b) define modalitites
 
   c) concept presentation - 3 min.
+
+
+**24/10/2014**
+- Download Arduino IDE from http://arduino.cc
+- Browse the examples from the Arduino IDE "Examples menu"
+- Register to 123D Circuits http://123d.circuits.io
+- Build as many circuits as you can using the Arduino examples as reference, using LEDS, Buttons, Motors.
 
 ### Useful references
 
