@@ -39,6 +39,12 @@ An overview of the technologies available to create connected objects, and some 
 
 ### Assignments
 
+**24/10/2014**
+- Download Arduino IDE from http://arduino.cc
+- Browse the examples from the Arduino IDE "Examples menu"
+- Register to 123D Circuits http://123d.circuits.io
+- Build as many circuits as you can using the Arduino examples as reference, using LEDS, Buttons, Motors.
+
 **17/10/2014**
 Based on the breakout game developed in class try:
 - Make the game go slower
@@ -61,11 +67,7 @@ Based on the breakout game developed in class try:
   c) concept presentation - 3 min.
 
 
-**24/10/2014**
-- Download Arduino IDE from http://arduino.cc
-- Browse the examples from the Arduino IDE "Examples menu"
-- Register to 123D Circuits http://123d.circuits.io
-- Build as many circuits as you can using the Arduino examples as reference, using LEDS, Buttons, Motors.
+
 
 ### Useful references
 
