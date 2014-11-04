@@ -36,8 +36,18 @@ An overview of the technologies available to create connected objects, and some 
 
 - **24/10/2014**: Interacting with the physical world [slides](https://github.com/fibasile/newmedia/raw/master/Lesson03.pdf)
 
+- **31/10/2014**: Exploring interaction [slides]
+(https://github.com/fibasile/newmedia/raw/master/Lesson04.pdf)
+
 
 ### Assignments
+
+**31/10/2014**
+- Download 123D Catch from App Store or Android Store, use it to scan an object
+- Study the built-in image filter and camera examples presented in class
+- Download and install OpenCV library for Processing, run and study the Face Tracking example
+- If you have access to a Kinect sensor, install the SimpleOpenNI library for processing and
+test the skeleton tracking example.  
 
 **24/10/2014**
 - Download Arduino IDE from http://arduino.cc
