@@ -39,8 +39,16 @@ An overview of the technologies available to create connected objects, and some 
 - **31/10/2014**: Exploring interaction [slides]
 (https://github.com/fibasile/newmedia/raw/master/Lesson04.pdf)
 
+- **21/11/2014**: Networking [slides]
+(https://github.com/fibasile/newmedia/raw/master/Lesson06.pdf)
+
+- **22/11/2014**: Building Interactivity
+No slides but hands-on activity
 
 ### Assignments
+
+**21-22/10/2014**
+- Work on your final project and document it via instructables.
 
 **31/10/2014**
 - Download 123D Catch from App Store or Android Store, use it to scan an object
@@ -76,6 +84,14 @@ Based on the breakout game developed in class try:
 
   c) concept presentation - 3 min.
 
+
+### Final projects 
+
+All students completed and delivered final projects by December 1st 2014.
+
+You can find all projects at the following:
+
+[http://www.instructables.com/id/IED-New-Media-2014/](http://www.instructables.com/id/IED-New-Media-2014/)
 
 
 
