@@ -30,40 +30,40 @@ An overview of the technologies available to create connected objects, and some 
 
 ### Slides:
 
-- **26/09/2014**: Course Introduction [slides](https://github.com/fibasile/newmedia/raw/master/Lesson00.pdf), New Media and Interaction [slides](https://github.com/fibasile/newmedia/raw/master/Lesson01.pdf)
+- **Lesson 1**: Course Introduction [slides](https://github.com/fibasile/newmedia/raw/master/Lesson00.pdf), New Media and Interaction [slides](https://github.com/fibasile/newmedia/raw/master/Lesson01.pdf)
 
-- **17/10/2014**: Programming interactivity [slides](https://github.com/fibasile/newmedia/raw/master/Lesson02.pdf), [examples](https://github.com/fibasile/newmedia/raw/master/pjs.zip)
+- **Lesson 2**: Programming interactivity [slides](https://github.com/fibasile/newmedia/raw/master/Lesson02.pdf), [examples](https://github.com/fibasile/newmedia/raw/master/pjs.zip)
 
-- **24/10/2014**: Interacting with the physical world [slides](https://github.com/fibasile/newmedia/raw/master/Lesson03.pdf)
+- **Lesson 3**: Interacting with the physical world [slides](https://github.com/fibasile/newmedia/raw/master/Lesson03.pdf)
 
-- **31/10/2014**: Exploring interaction [slides]
+- **Lesson 4**: Exploring interaction [slides]
 (https://github.com/fibasile/newmedia/raw/master/Lesson04.pdf)
 
-- **21/11/2014**: Networking [slides]
+- **Lesson 5**: Networking [slides]
 (https://github.com/fibasile/newmedia/raw/master/Lesson06.pdf)
 
-- **22/11/2014**: Building Interactivity
+- **Lesson 6**: Building Interactivity
 No slides but hands-on activity
 
 ### Assignments
 
-**21-22/10/2014**
+**Lesson 6**
 - Work on your final project and document it via instructables.
 
-**31/10/2014**
+**Lesson 5**
 - Download 123D Catch from App Store or Android Store, use it to scan an object
 - Study the built-in image filter and camera examples presented in class
 - Download and install OpenCV library for Processing, run and study the Face Tracking example
 - If you have access to a Kinect sensor, install the SimpleOpenNI library for processing and
 test the skeleton tracking example.  
 
-**24/10/2014**
+**Lesson 4**
 - Download Arduino IDE from http://arduino.cc
 - Browse the examples from the Arduino IDE "Examples menu"
 - Register to 123D Circuits http://123d.circuits.io
 - Build as many circuits as you can using the Arduino examples as reference, using LEDS, Buttons, Motors.
 
-**17/10/2014**
+**Lesson 3**
 Based on the breakout game developed in class try:
 - Make the game go slower
 - Add 3 lives to be used before game over 
@@ -73,7 +73,7 @@ Based on the breakout game developed in class try:
 - Extra credits: make another game
 
 
-**26/09/2014** 
+**Lesson 2** 
 - 3 examples of good interaction design
 - 3 examples of bad interaction design
 - Define your final project
@@ -87,10 +87,13 @@ Based on the breakout game developed in class try:
 
 ### Final projects 
 
+**2015**
+All students need to complete and deliver a final project on: 
+[http://instructables.com](http://instructables.com)
+
+**2014**
 All students completed and delivered final projects by December 1st 2014.
-
 You can find all projects at the following:
-
 [http://www.instructables.com/id/IED-New-Media-2014/](http://www.instructables.com/id/IED-New-Media-2014/)
 
 
